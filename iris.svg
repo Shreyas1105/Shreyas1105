@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="192" height="192">
+<style>
+@keyframes float {from {transform:translateY(-1.6px)} to {transform:translateY(1.6px)}}
+@keyframes twinkle {from {opacity:.32} to {opacity:1}}
+@keyframes scan {from {transform:translateY(0)} to {transform:translateY(35px)}}
+@media(prefers-reduced-motion:no-preference){
+.hover {animation:float 2.2s ease-in-out infinite alternate}
+.star {animation:twinkle 1.9s ease-in-out infinite alternate}
+.ray {animation:scan 3s -1.75s ease-in-out infinite alternate}
+}
+</style>
+<defs>
+<linearGradient id="sky" x2="0" y2="1">
+<stop stop-color="#10132e"/><stop offset="1" stop-color="#28224c"/>
+</linearGradient>
+<radialGradient id="light"><stop stop-color="#794ab9" stop-opacity=".45"/><stop offset="1" stop-color="#794ab9" stop-opacity="0"/></radialGradient>
+<path id="star" d="M0 -5L1 -1 5 0 1 1 0 5 -1 1 -5 0 -1 -1Z"/>
+</defs>
+<rect width="96" height="96" rx="17" fill="url(#sky)"/>
+<circle cx="48" cy="48" r="48" fill="url(#light)"/>
+<g fill="#ffc389">
+<use href="#star" x="15" y="24" class="star"/><use href="#star" x="80" y="71"/>
+<circle cx="27" cy="12" r="1"/><circle cx="12" cy="61" r="1.3"/><circle cx="69" cy="82" r="1"/>
+<circle cx="81" cy="38" r="1.35"/><circle cx="62" cy="14" r="1.2"/><circle cx="24" cy="80" r="1.25"/>
+</g>
+<g fill="#fff0d9"><circle cx="79" cy="21" r="1.25"/><circle cx="17" cy="43" r="1"/><circle cx="87" cy="54" r=".95"/><circle cx="42" cy="85" r="1"/></g>
+<path stroke="#695692" stroke-width="1.25" fill="none" d="M16 68L30 56L44 66L65 42L81 35"/>
+<g fill="#ffc995"><circle cx="16" cy="68" r="2"/><circle cx="30" cy="56" r="2"/><circle cx="65" cy="42" r="2"/><circle cx="81" cy="35" r="2"/></g>
+<path d="M46 77Q52 61 46 41" fill="none" stroke="#70dfbe" stroke-width="4"/>
+<path d="M49 77Q49 56 76 49Q55 64 49 77" fill="#80f3ca"/>
+<path d="M48 78Q43 61 23 57Q28 70 48 78" fill="#4cb6ae"/>
+<path d="M48 78Q43 65 23 57Q42 61 48 78" fill="#9fffe3"/>
+<g class="hover">
+<path d="M48 46Q26 24 47 15Q68 25 48 46" fill="#dfcaff"/>
+<path d="M47 18Q44 30 48 46Q59 32 47 18" fill="#ae80fb"/>
+<path d="M47 46Q17 48 23 24Q38 25 47 46" fill="#9972ee"/>
+<path d="M47 46Q77 48 72 23Q57 24 47 46" fill="#b38bff"/>
+<path d="M23 24Q26 37 47 46Q22 46 23 24M72 23Q64 39 47 46Q72 44 72 23Z" fill="#7957de"/>
+<path d="M47 44Q25 35 23 51Q36 57 47 44Q58 57 72 51Q68 35 47 44" fill="#e0c1ff"/>
+<path d="M47 41Q26 50 47 64Q68 50 47 41" fill="#aa7ff7"/>
+<path d="M39 41L47 44L55 41L47 54Z" fill="#ffd381"/>
+</g>
+</svg>
